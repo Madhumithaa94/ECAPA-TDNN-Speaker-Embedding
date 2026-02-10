@@ -1,0 +1,17 @@
+# Virtual environment
+ecapa_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Downloaded models & caches
+pretrained_ecapa/
+hf_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated embeddings
+embeddings/
